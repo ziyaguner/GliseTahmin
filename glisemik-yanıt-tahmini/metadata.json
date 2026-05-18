@@ -1,0 +1,6 @@
+{
+  "name": "GliseTahmin",
+  "description": "Makine öğrenmesi prensipleri kullanılarak kişiselleştirilmiş tokluk glisemik yanıt tahmini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
