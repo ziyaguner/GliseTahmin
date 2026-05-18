@@ -42,13 +42,13 @@ Bu proje, kullanıcının glisemik yanıtlarını yalnızca statik bir şekilde 
       <td align="center"><b>Ana Kontrol Paneli (Dashboard)</b></td>
     </tr>
     <tr>
-      <td><img src="glisemik-yanıt-tahmini/screenshot_main.png" alt="Dashboard Görünümü" width="100%"></td>
+      <td><img src="screenshot_main.png" alt="Dashboard Görünümü" width="100%"></td>
     </tr>
     <tr>
       <td align="center"><b>Analiz ve Grafikler</b></td>
     </tr>
     <tr>
-      <td><img src="glisemik-yanıt-tahmini/screenshot_hero.png" alt="Analiz Grafikleri" width="100%"></td>
+      <td><img src="screenshot_hero.png" alt="Analiz Grafikleri" width="100%"></td>
     </tr>
   </table>
 </div>
@@ -61,7 +61,7 @@ Sistemin en yenilikçi tarafı **Dinamik** olmasıdır. Standart modeller bir ke
 
 1. 🟢 **Başlangıç Eğitimi (Cold Start):** Eğer sistem ilk kez çalıştırılıyorsa, literatüre (Örn: *Zeevi et al., Cell 2015*) dayalı olarak **1500 adet klinik sentetik veri** ile ilk öğrenimini tamamlar.
 2. 🔄 **Geri Bildirim Döngüsü (Feedback Loop):** Hasta yemek yedikten 2 saat sonra gerçek kan şekeri değerini girer. Model aradaki hatayı hesaplayarak kendi ağırlıklarını (`weights`) günceller.
-3. 🎯 **Kişiselleştirilmiş Tıp (Personalized Medicine):** Zamanla sistem, kullanıcının spesifik metabolizmasına %100 uyum sağlar. Modelin yeni zekası `glisemik-yanıt-tahmini/python_backend/glycemic_model.json` içerisine kalıcı olarak kaydedilir.
+3. 🎯 **Kişiselleştirilmiş Tıp (Personalized Medicine):** Zamanla sistem, kullanıcının spesifik metabolizmasına %100 uyum sağlar. Modelin yeni zekası `python_backend/glycemic_model.json` içerisine kalıcı olarak kaydedilir.
 
 ---
 
@@ -84,7 +84,7 @@ Projenin tam kapasiteyle çalışabilmesi için iki motorun (Back ve Front) ayn�
 ### 1. Arka Plan Yapay Zeka Motoru (Backend)
 Yeni bir terminal açın ve sırasıyla çalıştırın:
 ```bash
-cd glisemik-yanıt-tahmini/python_backend
+cd python_backend
 pip install -r requirements.txt
 python -m uvicorn app:app --reload --port 8000
 ```
@@ -93,7 +93,6 @@ python -m uvicorn app:app --reload --port 8000
 ### 2. Ön Yüz Arayüzü (Frontend)
 Ayrı bir terminal daha açın ve sırasıyla çalıştırın:
 ```bash
-cd glisemik-yanıt-tahmini
 npm install
 npm run dev
 ```
